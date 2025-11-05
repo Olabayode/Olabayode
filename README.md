@@ -4,7 +4,7 @@
 
 
 ## ABOUT ME
-## 👋 Hi, I'm Emmanuel Olabayode  
+## 👋 Hi, I'm Emmanuel Olabayode Olure
 
 I'm a passionate learner and developer who enjoys turning ideas into real, working projects.  
 I love exploring new technologies, improving my coding skills, and building things that solve everyday problems.  
@@ -14,7 +14,7 @@ always trying to write cleaner, smarter, and more efficient code.
 
 🚀 I'm a big believer in learning by doing, so you’ll find small practice projects and creative experiments here.  
 
-🎨 Outside of coding, I’m curious about **automation**, how technology connects people and a very competitive gamer. 
+🎨 Outside of coding, I’m curious about **automation**, **robotics engineering**, how technology connects people and a very competitive gamer. 
 I believe in constant growth one project, one bug fix, and one commit at a time.  
 
 ## 🧠 Tech Skills
@@ -36,3 +36,10 @@ My current focus is on writing clean, functional, and user-friendly code.
 ## Major Goal
 I'm on a quest to suceed in bringing my imaginations to life through coding. I'll want you seeing this to come along with me. 
 No one said it'll be easy but it'll be worth it.🚀 
+
+## Social Media Links
+You can connect with me through my social links below:
+
+- <a href="www.linkedin.com/in/emmanuel-olabayode-b600272a8">LinkedIn</a>
+- <a href="https://portfolio-nine-wheat-57.vercel.app">Portfolio</a>
+- <a href="mailto:emmanuelolabayode@gmail.com">Email</a>
