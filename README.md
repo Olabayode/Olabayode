@@ -1,17 +1,20 @@
 <img src="./assets/gitHub banner1.png" alt="Banner">
 
+![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FOlabayode&label=Profile+Visits&icon=journal-bookmark-fill&color=%230d6efd&message=&style=plastic&tz=UTC)
+
+
 ## ABOUT ME
 ## 👋 Hi, I'm Emmanuel Olabayode  
 
 I'm a passionate learner and developer who enjoys turning ideas into real, working projects.  
 I love exploring new technologies, improving my coding skills, and building things that solve everyday problems.  
 
-💻 I spend most of my time experimenting with **JavaScript**, **Python**, and web development tools —  
+💻 I spend ample time experimenting with **JavaScript**, **Python**, and web development tools —  
 always trying to write cleaner, smarter, and more efficient code.  
 
-🚀 I'm a big believer in learning by doing, so you’ll often find small practice projects and creative experiments here.  
+🚀 I'm a big believer in learning by doing, so you’ll find small practice projects and creative experiments here.  
 
-🎨 Outside of coding, I’m curious about **design**, **automation**, and how technology connects people.  
+🎨 Outside of coding, I’m curious about **automation**, how technology connects people and a very competitive gamer. 
 I believe in constant growth — one project, one bug fix, and one commit at a time.  
 
 ## 🧠 Tech Skills
@@ -20,18 +23,16 @@ I’m building a strong foundation in **web development** and enjoy working with
 My current focus is on writing clean, functional, and user-friendly code.  
 
 ### 🖥️ Languages & Tools
-- **JavaScript (ES6+)** – my main language for building interactive web projects  
-- **HTML5 & CSS3** – strong understanding of responsive layouts and modern styling  
+- **JavaScript** – my main language for building interactive web projects  
+- **HTML & CSS** – good understanding of responsive layouts and modern styling  
 - **Python** – used for scripting, automation, and backend projects  
-- **Git & GitHub** – version control, branching, and project collaboration  
-- **Node.js** – learning backend development and working with APIs  
+- **Git & GitHub** – version control, branching, and project collaboration   
 - **VS Code** – my go-to editor for everything from debugging to quick builds  
 
-### 🔧 Currently Learning
-- Building full-stack web apps using **Express.js** and **MongoDB**  
-- Improving UI/UX skills with **React**  
-- Writing cleaner, reusable code using modern **JavaScript design patterns**
-
 ## Stats
-<img align="left" height="110" width=50% src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olabayode&layout=compact&theme=radical">
+<img align="left" height="110" width=45% src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olabayode&layout=compact&theme=radical">
 <img align="center" height="-170" width=50% src="https://github-readme-stats.vercel.app/api?username=Olabayode&layout=compact&theme=radical">
+
+## Major Goal
+I'm on a quest to suceed in bringing my imaginations to life through coding. I'll want you seeing this to come along with me. 
+No one said it'll be easy but it'll be worth it.🚀 
