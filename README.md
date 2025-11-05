@@ -9,13 +9,13 @@
 I'm a passionate learner and developer who enjoys turning ideas into real, working projects.  
 I love exploring new technologies, improving my coding skills, and building things that solve everyday problems.  
 
-💻 I spend ample time experimenting with **JavaScript**, **Python**, and web development tools —  
+💻 I spend ample time experimenting with **JavaScript**, **Python**, and web development tools  
 always trying to write cleaner, smarter, and more efficient code.  
 
 🚀 I'm a big believer in learning by doing, so you’ll find small practice projects and creative experiments here.  
 
 🎨 Outside of coding, I’m curious about **automation**, how technology connects people and a very competitive gamer. 
-I believe in constant growth — one project, one bug fix, and one commit at a time.  
+I believe in constant growth one project, one bug fix, and one commit at a time.  
 
 ## 🧠 Tech Skills
 
