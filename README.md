@@ -1,6 +1,7 @@
 <img src="./assets/gitHub banner1.png" alt="Banner">
 
-![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FOlabayode&label=Profile+Visits&icon=journal-bookmark-fill&color=%230d6efd&message=&style=plastic&tz=UTC)
+![Profile Views](https://komarev.com/ghpvc/?username=Olabayode&label=Profile+Visits&color=0d6efd&style=plastic)
+
 
 
 ## ABOUT ME
