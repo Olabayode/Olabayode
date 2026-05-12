@@ -30,10 +30,6 @@ My current focus is on writing clean, functional, and user-friendly code.
 - **Git & GitHub** – version control, branching, and project collaboration   
 - **VS Code** – my go-to editor for everything from debugging to quick builds  
 
-## Stats
-<img align="left" height="170" width=45% src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olabayode&layout=compact&theme=radical">
-<img align="center" height="170" width=50% src="https://github-readme-stats.vercel.app/api?username=Olabayode&layout=compact&theme=radical">
-
 ## Major Goal
 I'm on a quest to suceed in bringing my imaginations to life through coding. I'll want you seeing this to come along with me. 
 No one said it'll be easy but it'll be worth it.🚀 
